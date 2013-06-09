@@ -1,0 +1,42 @@
+## ROMs
+
+* [CyanogenMod](http://www.cyanogenmod.org/)
+* Bugless Beast (Great while it lasted; now even the author's website is gone.)
+
+## Kernels
+
+* [franco.Kernel](http://forum.xda-developers.com/showthread.php?t=1367341)
+
+## Scripts
+
+### Restore some settings for franco.Kernel after boot
+
+Stick this on the SD card:
+
+```bash
+#!/bin/bash
+# Run this after rebooting Toro (VZW Galaxy Nexus) with the franco.Kernel.
+## See http://forum.xda-developers.com/showpost.php?p=28152737&postcount=2.
+
+# Color Multipliers
+## Set to system default.
+echo 2000000000 2000000000 2000000000 > /sys/class/misc/colorcontrol/multiplier
+echo "[x] Color Multipliers"
+
+# Gamma Control
+## No special weighting.
+echo 0 0 0 > /sys/class/misc/colorcontrol/v1_offset
+echo "[x] Gamma Control"
+
+# Sound High Performance
+## Enable it!
+echo 1 > /sys/devices/virtual/misc/soundcontrol/highperf_enabled
+echo "[x] Sound High Performance"
+
+```
+
+Boot -> open a terminal -> run:
+
+```bash
+bash /sdcard/franco_kernel_toro_setup.sh
+```
