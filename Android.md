@@ -6,6 +6,7 @@
 ## Kernels
 
 * [franco.Kernel](http://forum.xda-developers.com/showthread.php?t=1367341)
+* [Leankernel](http://forum.xda-developers.com/showthread.php?t=2226290)
 
 ## Tips
 
