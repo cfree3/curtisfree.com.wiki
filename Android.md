@@ -1,6 +1,7 @@
 ## ROMs
 
 * [CyanogenMod](http://www.cyanogenmod.org/)
+  * [Google Apps](http://goo.im/gapps)
 * Bugless Beast (Great while it lasted; now even the author's website is gone.)
 
 ## Kernels
