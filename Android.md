@@ -7,6 +7,10 @@
 
 * [franco.Kernel](http://forum.xda-developers.com/showthread.php?t=1367341)
 
+## Tips
+
+* [Flashing a ROM on an encrypted Galaxy Nexus](http://forum.xda-developers.com/showpost.php?p=25340449&postcount=39)
+
 ## Scripts
 
 ### Restore some settings for franco.Kernel after boot
