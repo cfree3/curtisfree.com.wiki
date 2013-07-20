@@ -4,4 +4,4 @@
 
 ## Mail
 
-* [Disabling inline attachment icons/previews](http://www.ivanexpert.com/blog/2012/08/disable-apple-mail-inline-attachments/) is simple
+* [Disabling full inline attachment previews](http://www.ivanexpert.com/blog/2012/08/disable-apple-mail-inline-attachments/) (not icons) is simple
