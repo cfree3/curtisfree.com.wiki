@@ -1,7 +1,8 @@
 ## ROMs
 
 * [CyanogenMod](http://www.cyanogenmod.org/)
-  * [Google Apps](http://goo.im/gapps)
+  * ["Standard" Google Apps](http://goo.im/gapps)
+  * [Paranoid Android's Google Apps](http://forum.xda-developers.com/showthread.php?t=2397942)
 * Bugless Beast (Great while it lasted; now even the author's website is gone.)
 
 ## Kernels
