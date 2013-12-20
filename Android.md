@@ -12,6 +12,7 @@
 ## Tips
 
 * [Flashing a ROM on an encrypted Galaxy Nexus](http://forum.xda-developers.com/showpost.php?p=25340449&postcount=39)
+* [`adb backup`](http://forum.xda-developers.com/showthread.php?t=1420351)
 
 ## Scripts
 
