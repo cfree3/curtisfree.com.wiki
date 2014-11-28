@@ -4,6 +4,8 @@
   * ["Standard" Google Apps](http://goo.im/gapps)
   * [Paranoid Android's Google Apps](http://forum.xda-developers.com/showthread.php?t=2397942)
 * Bugless Beast (Great while it lasted; now even the author's website is gone.)
+* [Shiny ROM](http://rootzwiki.com/topic/36706-romaosp8914-shiny-rom-ota-like-stock-android-444-ktu84p/) (Verizon, Samsung Galaxy Nexus)
+* [Digitalhigh GPE](http://forum.xda-developers.com/showthread.php?t=2716306) (Verizon, HTC One M8)
 
 ## Kernels
 
