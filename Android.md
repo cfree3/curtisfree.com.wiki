@@ -16,6 +16,7 @@
 
 * [Flashing a ROM on an encrypted Galaxy Nexus](http://forum.xda-developers.com/showpost.php?p=25340449&postcount=39)
 * [`adb backup`](http://forum.xda-developers.com/showthread.php?t=1420351)
+* Upgrading (without wiping) from a Nexus factory image involves [manually flashing](https://www.reddit.com/r/Nexus5/comments/2phqy7/howto_upgrade_android_using_nexus_factory_images/) [partitions individually](https://www.reddit.com/r/nexus6/comments/2ywu1m/guide_to_flashing_51_factory_image_without_wiping)
 
 ## Scripts
 
