@@ -1,3 +1,3 @@
-Check out [**CurtisFree.com**][cf]!
+Check out [**Curtis Free**][cf] (`.com`)!
 
-[cf]: http://curtisfree.com
+[cf]: https://curtisfree.com
