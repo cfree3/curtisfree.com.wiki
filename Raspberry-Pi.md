@@ -24,3 +24,7 @@ rpi-update
 # ...
 reboot
 ```
+
+### Upgrading from Wheezy (7) to Jessie (8)
+
+This involves updating the repo list and running `dist-upgrade`. There are helpful guides on [HowtoForge](https://www.howtoforge.com/tutorial/how-to-upgrade-debian-wheezy-to-jessie-stable-release/) and [the Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=121880).
