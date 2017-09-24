@@ -25,6 +25,12 @@ rpi-update
 reboot
 ```
 
-### Upgrading from Wheezy (7) to Jessie (8)
+### Upgrading the OS
+
+#### Wheezy (7) to Jessie (8)
 
 This involves updating the repo list and running `dist-upgrade`. There are helpful guides on [HowtoForge](https://www.howtoforge.com/tutorial/how-to-upgrade-debian-wheezy-to-jessie-stable-release/) and [the Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=121880).
+
+#### Jessie (8) to Stretch (9)
+
+There's a [simple guide](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9) on LinuxConfig.org. (Their post suggests running both `upgrade` and `dist-upgrade`, but just executing [the latter](https://askubuntu.com/a/226213) does the trick.)
