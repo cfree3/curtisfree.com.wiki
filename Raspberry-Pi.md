@@ -15,9 +15,25 @@ apt-get dist-upgrade
 # ...
 apt-get clean
 # ...
-rpi-update
-# ...
 reboot
+```
+
+### `rpi-update`
+
+The above instructions previously recommended running `rpi-update` before rebooting. However, the latest version of the tool issues this warning:
+
+```
+#############################################################
+WARNING: 'rpi-update' updates to pre-releases of the linux
+kernel tree and Videocore firmware.
+
+'rpi-update' should only be used if there is a specific
+reason to do so - for example, a request by a Raspberry Pi
+engineer.
+
+DO NOT use 'rpi-update' as part of a regular update process.
+
+##############################################################
 ```
 
 ### Upgrading the OS
