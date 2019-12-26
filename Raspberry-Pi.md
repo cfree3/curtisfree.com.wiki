@@ -45,3 +45,7 @@ This involves updating the repo list and running `dist-upgrade`. There are helpf
 #### Jessie (8) to Stretch (9)
 
 There's a [simple guide](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9) on LinuxConfig.org. (Their post suggests running both `upgrade` and `dist-upgrade`, but just executing [the latter](https://askubuntu.com/a/226213) does the trick.)
+
+#### Stretch (9) to Buster (10)
+
+There are simple upgrade instructions on [the Raspbian blog post announcing the update](https://www.raspberrypi.org/blog/buster-the-new-version-of-raspbian/).
