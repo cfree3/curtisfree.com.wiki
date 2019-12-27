@@ -7,3 +7,8 @@
 ## Mail
 
 * [Disabling full inline attachment previews](http://www.ivanexpert.com/blog/2012/08/disable-apple-mail-inline-attachments/) (not icons) is simple.
+
+## Mouunting an `ext3` partition
+
+* [`ext4fuse` makes this
+  easy.](https://hackmylinux.com/2018/02/18/how-to-mount-and-read-a-linux-partition-on-a-mac-ext2-ext3-ext4/)
