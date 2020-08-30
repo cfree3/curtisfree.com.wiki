@@ -18,7 +18,7 @@ apt-get clean
 reboot
 ```
 
-### `rpi-update`
+#### `rpi-update`
 
 The above instructions previously recommended running `rpi-update` before rebooting. However, the latest version of the tool issues this warning:
 
@@ -49,3 +49,7 @@ There's a [simple guide](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from
 #### Stretch (9) to Buster (10)
 
 There are simple upgrade instructions on [the Raspbian blog post announcing the update](https://www.raspberrypi.org/blog/buster-the-new-version-of-raspbian/).
+
+### Mounting HFS+ volumes
+
+Per [an answer on Ask Ubuntu](https://askubuntu.com/questions/332315/how-to-read-and-write-hfs-journaled-external-hdd-in-ubuntu-without-access-to-os), the `force` option may be required in order to mount an HFS+ volume as read-write (vs. read-only).
